@@ -1,0 +1,29 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // Language & Module Settings
+    "target": "es2025",
+    "module": "nodenext",
+"skipLibCheck": true,
+    // Strictness & Safety
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noUncheckedIndexedAccess": true,
+
+    // File Layout
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Environment Settings
+    "lib": ["esnext"],
+    "types": ["node"]
+    
+  
+
+  },
+
+  // Project File Inclusion
+  "include": ["src/**/*", "index.ts"],
+  "exclude": ["node_modules"]
+}
